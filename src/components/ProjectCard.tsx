@@ -86,7 +86,7 @@ export const ProjectCard = memo(function ProjectCard({
         }}
         style={{ rotateX: rx, rotateY: ry, transformStyle: "preserve-3d" }}
         whileHover={{ z: 40 }}
-        className="relative cursor-none overflow-hidden rounded-3xl border border-ink/10 bg-ink-800/60 outline-none backdrop-blur-xl transition-colors duration-500 focus-visible:ring-2 focus-visible:ring-ink/70"
+        className="relative cursor-none overflow-hidden rounded-3xl border border-ink/10 bg-ink-800/60 outline-none transition-colors duration-500 focus-visible:ring-2 focus-visible:ring-ink/70"
       >
         {/* Key art */}
         <div className="relative aspect-4/3 overflow-hidden">

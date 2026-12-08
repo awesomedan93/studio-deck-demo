@@ -180,7 +180,7 @@ export function Library({
                 className={`cursor-none rounded-full border px-3.5 py-1.5 text-xs transition-colors ${
                   on
                     ? "border-brand bg-brand text-ink-950"
-                    : "border-ink/12 bg-ink-900/60 text-ink/60 backdrop-blur-md hover:border-ink/30 hover:text-ink"
+                    : "border-ink/12 bg-ink-900/60 text-ink/60 hover:border-ink/30 hover:text-ink"
                 }`}
               >
                 {c}

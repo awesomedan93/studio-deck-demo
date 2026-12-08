@@ -72,27 +72,30 @@ export function Backdrop({ palette, hidden = false }: { palette: Palette; hidden
   return (
     <div
       className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-ink-950"
-      /* Three 120px-blur blobs animating behind an opaque deck cost real
-         frames and show nothing. */
+      /* Hidden outright while the deck is up: three 150px-blur blobs
+         animating behind an opaque overlay cost real frames and show nothing.
+         Opacity lives inline because Motion owns these nodes — a utility
+         class here is silently overridden, which is how the light theme
+         shipped with the dark theme's values. */
       style={{ display: hidden ? "none" : undefined }}
     >
       <motion.div
-        className="animate-drift absolute -top-1/3 -left-1/4 h-[80vmax] w-[80vmax] rounded-full opacity-[0.05] blur-[150px]"
+        className="animate-drift absolute -top-1/3 -left-1/4 h-[80vmax] w-[80vmax] rounded-full blur-[150px]"
         animate={{ backgroundColor: palette.from }}
         transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
-        style={{ opacity: 0.22 }}
+        style={{ opacity: 0.05 }}
       />
       <motion.div
-        className="animate-drift absolute -right-1/4 -bottom-1/3 h-[70vmax] w-[70vmax] rounded-full opacity-[0.04] blur-[150px]"
+        className="animate-drift absolute -right-1/4 -bottom-1/3 h-[70vmax] w-[70vmax] rounded-full blur-[150px]"
         animate={{ backgroundColor: palette.to }}
         transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
-        style={{ opacity: 0.2, animationDelay: "-9s" }}
+        style={{ opacity: 0.04, animationDelay: "-9s" }}
       />
       <motion.div
-        className="animate-drift absolute top-1/4 left-1/3 h-[55vmax] w-[55vmax] rounded-full opacity-[0.03] blur-[160px]"
+        className="animate-drift absolute top-1/4 left-1/3 h-[55vmax] w-[55vmax] rounded-full blur-[160px]"
         animate={{ backgroundColor: palette.via }}
         transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
-        style={{ opacity: 0.16, animationDelay: "-17s" }}
+        style={{ opacity: 0.03, animationDelay: "-17s" }}
       />
 
       <motion.div className="absolute inset-0" style={{ background: spotlight }} />
