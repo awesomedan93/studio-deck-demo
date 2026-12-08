@@ -115,6 +115,20 @@ function metrics(o: Loose): Metric[] {
   return out
 }
 
+/**
+ * Resolve an asset path against the deployed base.
+ *
+ * The data files carry root-absolute paths like `/projects/x.jpg`, which are
+ * right when the app is served from the domain root and wrong under a GitHub
+ * project page at `/<repo>/`. Vite knows the base; this applies it so the
+ * data does not have to care where the app is mounted.
+ */
+function asset(path: string | undefined): string | undefined {
+  if (!path || !path.startsWith("/")) return path
+  const base = import.meta.env.BASE_URL || "/"
+  return `${base.replace(/\/$/, "")}/${path.replace(/^\//, "")}`
+}
+
 /** Stable 32-bit hash of the id, so generated choices survive a re-import. */
 function hash(s: string): number {
   let h = 2166136261
@@ -176,10 +190,12 @@ function normalizeOne(raw: Loose, i: number): Project | undefined {
     motif,
     award: first(raw, "award", "awards", "recognition"),
     featured: raw.featured === true || raw.featured === 1 || raw.sticky === true,
-    image: first(raw, "image", "thumbnail", "featured_image", "cover", "photo"),
-    thumb: first(raw, "thumb", "thumbnail_small"),
-    video: first(raw, "video", "mp4", "clip"),
-    gallery: list(raw, "gallery", "images", "screenshots", "photos"),
+    image: asset(first(raw, "image", "thumbnail", "featured_image", "cover", "photo")),
+    thumb: asset(first(raw, "thumb", "thumbnail_small")),
+    video: asset(first(raw, "video", "mp4", "clip")),
+    gallery: list(raw, "gallery", "images", "screenshots", "photos")
+      .map((g) => asset(g))
+      .filter((g): g is string => !!g),
     solution: first(raw, "solution", "approach"),
     results: first(raw, "results", "outcome", "impact"),
     price: first(raw, "price", "budget", "value"),
