@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Source photography before transcoding; only public/projects is shipped.
+public/img/

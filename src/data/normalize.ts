@@ -177,6 +177,7 @@ function normalizeOne(raw: Loose, i: number): Project | undefined {
     award: first(raw, "award", "awards", "recognition"),
     featured: raw.featured === true || raw.featured === 1 || raw.sticky === true,
     image: first(raw, "image", "thumbnail", "featured_image", "cover", "photo"),
+    thumb: first(raw, "thumb", "thumbnail_small"),
     video: first(raw, "video", "mp4", "clip"),
     gallery: list(raw, "gallery", "images", "screenshots", "photos"),
     solution: first(raw, "solution", "approach"),

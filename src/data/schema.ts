@@ -42,6 +42,8 @@ export type Project = {
   featured: boolean
   /** Featured image, when the source has one. Sits under the procedural art. */
   image?: string
+  /** Small rendition for the card grid. Falls back to `image` when absent. */
+  thumb?: string
   /** Looping clip for the key art, muted and without controls. */
   video?: string
   /** Everything else shot for the project; the key art cycles through it. */

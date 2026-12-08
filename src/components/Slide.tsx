@@ -192,9 +192,11 @@ export function Slide({ project, position, total }: Props) {
         </motion.div>
         </motion.div>
 
-        {/* Feather the art into the copy column on both axes */}
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink-950 via-ink-950/15 to-transparent lg:via-ink-950/40" />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950/80 via-transparent to-ink-950/40" />
+        {/* Feather the art into the copy column on both axes. Lighter than it
+            was: on a dark page these edges read as shadow, but on cream they
+            are a veil, and at the old weights they bleached the photograph. */}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink-950 via-ink-950/8 to-transparent lg:via-ink-950/20" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950/45 via-transparent to-ink-950/20" />
 
         {/* Frame indicators — a quiet count of what is left to show, and a way
             to jump to a shot when someone in the room asks about it. */}

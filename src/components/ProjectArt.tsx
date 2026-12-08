@@ -250,6 +250,7 @@ export const ProjectArt = memo(function ProjectArt({
               alt=""
               aria-hidden
               decoding="async"
+            loading="lazy"
               initial={false}
               animate={{ opacity: !stacked || i === frame ? 1 : 0 }}
               transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
@@ -280,16 +281,20 @@ export const ProjectArt = memo(function ProjectArt({
             the project's identity through the grid. */}
         {showMedia ? (
           <>
+            {/* These weights were set when the gradient *was* the artwork. Over
+                a photograph the same wash leaves it hazy, so the tint is now a
+                hint of the palette rather than a coat of it, and the drawn
+                marks drop almost out — the photograph is the subject. */}
             <rect
               width="100"
               height="100"
               fill={`url(#${uid}-bg)`}
-              fillOpacity="0.52"
+              fillOpacity="0.2"
               style={{ mixBlendMode: "overlay" }}
             />
-            <rect width="100" height="100" fill={`url(#${uid}-glow)`} fillOpacity="0.5" />
-            <g opacity={0.4}>{shapes}</g>
-            <rect width="100" height="100" fill="#05060a" fillOpacity="0.22" />
+            <rect width="100" height="100" fill={`url(#${uid}-glow)`} fillOpacity="0.14" />
+            <g opacity={0.1}>{shapes}</g>
+            <rect width="100" height="100" fill="#05060a" fillOpacity="0.06" />
           </>
         ) : (
           <>

@@ -7,6 +7,7 @@ import { Library } from "./components/Library"
 import { Peek } from "./components/Peek"
 import { Present } from "./components/Present"
 import { SelectionDock } from "./components/SelectionDock"
+import { FpsMeter } from "./components/FpsMeter"
 import { TextProvider } from "./i18n/text"
 
 export default function App() {
@@ -62,6 +63,7 @@ function Deck() {
   return (
     <MotionConfig reducedMotion="user">
       <Backdrop palette={palette} hidden={stageClear} />
+      <FpsMeter />
       <Cursor />
 
       {/* Library stays mounted behind the deck so scroll position survives */}

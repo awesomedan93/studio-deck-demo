@@ -29,7 +29,9 @@
         "prefix": "-",
         "label": "wayfinding questions"
       }
-    ]
+    ],
+    "image": "/projects/harrow-pike-wayfinding.jpg",
+    "thumb": "/projects/harrow-pike-wayfinding-thumb.jpg"
   },
   {
     "id": "lumen-botanics-packaging",
@@ -61,7 +63,9 @@
         "prefix": "-",
         "label": "packaging weight"
       }
-    ]
+    ],
+    "image": "/projects/lumen-botanics-packaging.jpg",
+    "thumb": "/projects/lumen-botanics-packaging-thumb.jpg"
   },
   {
     "id": "fieldnote-data-tool",
@@ -93,7 +97,9 @@
         "suffix": "",
         "label": "departments served"
       }
-    ]
+    ],
+    "image": "/projects/fieldnote-data-tool.jpg",
+    "thumb": "/projects/fieldnote-data-tool-thumb.jpg"
   },
   {
     "id": "verso-mills-identity",
@@ -113,7 +119,9 @@
     "blurb": "A 140-year-old textile mill reopening as a workspace needed an identity that neither erased its history nor turned it into pastiche.",
     "solution": "We drew the letterforms from the mill's own cast-iron column capitals and nothing else. The palette is sampled from the building: brick, oxide, the particular green of the window frames. Applied sparingly, so the architecture stays the loudest thing in the room.",
     "results": "The identity has carried through two years of phased reopening without amendment.",
-    "metrics": []
+    "metrics": [],
+    "image": "/projects/verso-mills-identity.jpg",
+    "thumb": "/projects/verso-mills-identity-thumb.jpg"
   },
   {
     "id": "tollgate-sound-install",
@@ -140,7 +148,9 @@
         "prefix": "+",
         "label": "entrance dwell time"
       }
-    ]
+    ],
+    "image": "/projects/tollgate-sound-install.jpg",
+    "thumb": "/projects/tollgate-sound-install-thumb.jpg"
   },
   {
     "id": "kestrel-row-typeface",
@@ -167,7 +177,9 @@
         "prefix": "-",
         "label": "licensing cost"
       }
-    ]
+    ],
+    "image": "/projects/kestrel-row-typeface.jpg",
+    "thumb": "/projects/kestrel-row-typeface-thumb.jpg"
   },
   {
     "id": "brackish-spatial",
@@ -199,7 +211,9 @@
         "prefix": "-",
         "label": "fit-out cost"
       }
-    ]
+    ],
+    "image": "/projects/brackish-spatial.jpg",
+    "thumb": "/projects/brackish-spatial-thumb.jpg"
   },
   {
     "id": "ashgrove-installation",
@@ -225,7 +239,9 @@
         "suffix": "%",
         "label": "term-time occupancy"
       }
-    ]
+    ],
+    "image": "/projects/ashgrove-installation.jpg",
+    "thumb": "/projects/ashgrove-installation-thumb.jpg"
   },
   {
     "id": "pennant-editorial",
@@ -257,7 +273,9 @@
         "prefix": "-",
         "label": "page count"
       }
-    ]
+    ],
+    "image": "/projects/pennant-editorial.jpg",
+    "thumb": "/projects/pennant-editorial-thumb.jpg"
   },
   {
     "id": "millrace-wayfinding",
@@ -284,7 +302,9 @@
         "prefix": "-",
         "label": "navigation-related lateness"
       }
-    ]
+    ],
+    "image": "/projects/millrace-wayfinding.jpg",
+    "thumb": "/projects/millrace-wayfinding-thumb.jpg"
   },
   {
     "id": "gannet-data-tool",
@@ -316,7 +336,9 @@
         "suffix": "",
         "label": "feeds unified"
       }
-    ]
+    ],
+    "image": "/projects/gannet-data-tool.jpg",
+    "thumb": "/projects/gannet-data-tool-thumb.jpg"
   },
   {
     "id": "saltmarsh-packaging",
@@ -336,7 +358,9 @@
     "blurb": "A small producer needed gift packaging that could be assembled by hand in a kitchen, not a factory.",
     "solution": "One die-cut, no glue, folded in under a minute by someone who has not done it before. The print runs on uncoated stock the producer could source locally, which kept minimum orders low enough for a seasonal range to make sense.",
     "results": "The range sold through fully in its first season and has run each year since.",
-    "metrics": []
+    "metrics": [],
+    "image": "/projects/saltmarsh-packaging.jpg",
+    "thumb": "/projects/saltmarsh-packaging-thumb.jpg"
   },
   {
     "id": "oriel-sound",
@@ -368,7 +392,9 @@
         "prefix": "+",
         "label": "visit length"
       }
-    ]
+    ],
+    "image": "/projects/oriel-sound.jpg",
+    "thumb": "/projects/oriel-sound-thumb.jpg"
   },
   {
     "id": "thurlow-spatial",
@@ -400,7 +426,9 @@
         "suffix": "",
         "label": "bookable hours/week"
       }
-    ]
+    ],
+    "image": "/projects/thurlow-spatial.jpg",
+    "thumb": "/projects/thurlow-spatial-thumb.jpg"
   },
   {
     "id": "coldharbour-identity",
@@ -426,7 +454,9 @@
         "suffix": "",
         "label": "beers on one system"
       }
-    ]
+    ],
+    "image": "/projects/coldharbour-identity.jpg",
+    "thumb": "/projects/coldharbour-identity-thumb.jpg"
   },
   {
     "id": "linnet-installations",
@@ -458,7 +488,9 @@
         "suffix": "wk",
         "label": "run length"
       }
-    ]
+    ],
+    "image": "/projects/linnet-installations.jpg",
+    "thumb": "/projects/linnet-installations-thumb.jpg"
   },
   {
     "id": "ravensworth-typeface",
@@ -485,7 +517,9 @@
         "prefix": "+",
         "label": "legible reading distance"
       }
-    ]
+    ],
+    "image": "/projects/ravensworth-typeface.jpg",
+    "thumb": "/projects/ravensworth-typeface-thumb.jpg"
   },
   {
     "id": "pellow-data-tool",
@@ -517,7 +551,9 @@
         "suffix": "",
         "label": "years comparable"
       }
-    ]
+    ],
+    "image": "/projects/pellow-data-tool.jpg",
+    "thumb": "/projects/pellow-data-tool-thumb.jpg"
   },
   {
     "id": "burnsall-spatial",
@@ -549,7 +585,9 @@
         "prefix": "+",
         "label": "shop conversion"
       }
-    ]
+    ],
+    "image": "/projects/burnsall-spatial.jpg",
+    "thumb": "/projects/burnsall-spatial-thumb.jpg"
   },
   {
     "id": "mardale-packaging",
@@ -582,7 +620,9 @@
         "prefix": "-",
         "label": "board per shipment"
       }
-    ]
+    ],
+    "image": "/projects/mardale-packaging.jpg",
+    "thumb": "/projects/mardale-packaging-thumb.jpg"
   },
   {
     "id": "crowle-editorial",
@@ -608,7 +648,9 @@
         "suffix": "%",
         "label": "digital open rate"
       }
-    ]
+    ],
+    "image": "/projects/crowle-editorial.jpg",
+    "thumb": "/projects/crowle-editorial-thumb.jpg"
   },
   {
     "id": "haldon-sound",
@@ -635,7 +677,9 @@
         "prefix": "-",
         "label": "perceived wait time"
       }
-    ]
+    ],
+    "image": "/projects/haldon-sound.jpg",
+    "thumb": "/projects/haldon-sound-thumb.jpg"
   },
   {
     "id": "stanegate-wayfinding",
@@ -661,7 +705,9 @@
         "suffix": "",
         "label": "handovers resolved"
       }
-    ]
+    ],
+    "image": "/projects/stanegate-wayfinding.jpg",
+    "thumb": "/projects/stanegate-wayfinding-thumb.jpg"
   },
   {
     "id": "welbury-installations",
@@ -681,6 +727,8 @@
     "blurb": "A six-storey atrium that photographed well and felt like nothing to stand in.",
     "solution": "A suspended piece sized to be read from the third floor rather than the ground, which is where people actually spend time. From below it reads as weather; from the walkways it resolves into a single form.",
     "results": "The atrium is now the building's most-booked informal meeting space.",
-    "metrics": []
+    "metrics": [],
+    "image": "/projects/welbury-installations.jpg",
+    "thumb": "/projects/welbury-installations-thumb.jpg"
   }
 ]

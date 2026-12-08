@@ -1,6 +1,9 @@
-import { motion, useMotionTemplate, useMotionValue, useSpring } from "motion/react"
+import { motion, useMotionValue, useSpring } from "motion/react"
 import { Check, Plus, Sparkle } from "lucide-react"
 import { memo, useRef, useState } from "react"
+
+/** Diameter of the hover sheen, in px. */
+const SHEEN = 448
 import { subline, type Project } from "../data/projects"
 import { ProjectArt } from "./ProjectArt"
 import { useText } from "../i18n/useText"
@@ -32,10 +35,12 @@ export const ProjectCard = memo(function ProjectCard({
   // instead of snapping back when the pointer leaves.
   const rx = useSpring(0, SPRING)
   const ry = useSpring(0, SPRING)
-  const px = useMotionValue(50)
-  const py = useMotionValue(50)
-
-  const sheen = useMotionTemplate`radial-gradient(28rem 28rem at ${px}% ${py}%, #ff4e1d2e, transparent 65%)`
+  /* The sheen used to be a radial-gradient whose *position* was animated.
+     Moving a gradient repaints the whole card on every pointer event, which
+     cannot be composited. A fixed gradient on a layer that is translated
+     instead looks identical and costs a transform. */
+  const sheenX = useMotionValue(-SHEEN / 2)
+  const sheenY = useMotionValue(-SHEEN / 2)
 
   function handleMove(e: React.PointerEvent) {
     const el = ref.current
@@ -45,8 +50,8 @@ export const ProjectCard = memo(function ProjectCard({
     const ny = (e.clientY - r.top) / r.height
     ry.set((nx - 0.5) * 16)
     rx.set((0.5 - ny) * 16)
-    px.set(nx * 100)
-    py.set(ny * 100)
+    sheenX.set(e.clientX - r.left - SHEEN / 2)
+    sheenY.set(e.clientY - r.top - SHEEN / 2)
   }
 
   function reset() {
@@ -100,7 +105,7 @@ export const ProjectCard = memo(function ProjectCard({
               seed={project.index}
               palette={project.palette}
               motif={project.motif}
-              image={project.image}
+              image={project.thumb ?? project.image}
               video={project.video}
               gallery={project.gallery}
               cycle={hovered}
@@ -112,7 +117,17 @@ export const ProjectCard = memo(function ProjectCard({
           </motion.div>
 
           <div className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/10 to-transparent" />
-          <motion.div className="absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100" style={{ background: sheen }} />
+          <motion.div
+            aria-hidden
+            className="pointer-events-none absolute top-0 left-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+            style={{
+              width: SHEEN,
+              height: SHEEN,
+              x: sheenX,
+              y: sheenY,
+              background: "radial-gradient(closest-side, #ff4e1d2e, transparent)",
+            }}
+          />
 
           {/* Index + award rail */}
           <div className="absolute top-3 left-4 flex items-center gap-2">
