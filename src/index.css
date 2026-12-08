@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme {
+  /* Two faces only: Switzer for everything structural, Fraunces for the
+     italic accents. Switzer's figures are uniform width, so counters and
+     indices stay aligned without a monospace. */
+  --font-display: "Switzer", ui-sans-serif, system-ui, sans-serif;
+  --font-text: "Switzer", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", ui-serif, Georgia, serif;
+
+  /* Sampled from lucden.com: a warm off-white ground, near-black ink, and one
+     signature orange that does all the accent work. The ink-* ramp keeps its
+     old role — 950 is the page, and each step up is a surface sitting on top
+     of it — but the direction is inverted now that the ground is light. */
+  --color-ink-950: #fefff8;
+  --color-ink-900: #ffffff;
+  --color-ink-800: #faf9f1;
+  --color-ink-700: #f1efe4;
+  --color-ink-600: #e4e1d2;
+
+  /* The foreground. Every `text-ink/60`-style utility resolves against this. */
+  --color-ink: #0a0a0a;
+  --color-chalk: #0a0a0a;
+
+  --color-brand: #ff4e1d;
+  --color-brand-deep: #d93c0f;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+
+/* Fraunces earns its keep on the WONK axis; harmless where the axis is absent. */
+.font-serif {
+  font-variation-settings: "SOFT" 20, "WONK" 1;
+  font-optical-sizing: auto;
+}
+
+@layer base {
+  * {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-ink-950);
+    color: var(--color-chalk);
+    font-family: var(--font-text);
+    font-optical-sizing: auto;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: var(--color-brand);
+    color: #fff;
+  }
+
+  /* Slim, unobtrusive scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #0a0a0a26;
+    border: 3px solid transparent;
+    background-clip: content-box;
+    border-radius: 99px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #0a0a0a4d;
+    background-clip: content-box;
+  }
+}
+
+@utility glass {
+  background: color-mix(in oklab, var(--color-ink-900) 72%, transparent);
+  backdrop-filter: blur(24px) saturate(140%);
+  border: 1px solid #0a0a0a14;
+  box-shadow: 0 1px 2px #0a0a0a08, 0 12px 32px -16px #0a0a0a1f;
+}
+
+/* Film grain, scanned over the whole app */
+@utility grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.42'/%3E%3C/svg%3E");
+}
+
+@utility text-balance-tight {
+  text-wrap: balance;
+}
+
+/* Conic border that slowly rotates — used on the "live" chips */
+@keyframes spin-slow {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(6%, -8%, 0) scale(1.12);
+  }
+  66% {
+    transform: translate3d(-7%, 5%, 0) scale(0.95);
+  }
+}
+
+@keyframes shimmer {
+  to {
+    background-position: 200% center;
+  }
+}
+
+.animate-marquee {
+  animation: marquee 42s linear infinite;
+}
+
+.animate-drift {
+  animation: drift 26s ease-in-out infinite;
+}
+
+.shimmer-text {
+  background: linear-gradient(
+    100deg,
+    #0a0a0a 20%,
+    var(--color-brand) 40%,
+    var(--color-brand) 50%,
+    #0a0a0a 70%
+  );
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: shimmer 5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-drift,
+  .shimmer-text {
+    animation: none;
+  }
+}
+
+/* The custom cursor only renders at md+, so below that give the pointer back. */
+@media (max-width: 767px) {
+  .cursor-none {
+    cursor: auto;
+  }
+}

@@ -1,0 +1,686 @@
+[
+  {
+    "id": "harrow-pike-wayfinding",
+    "title": "Museum Wayfinding System",
+    "client": "Harrow & Pike",
+    "category": "Wayfinding",
+    "discipline": [
+      "Wayfinding"
+    ],
+    "tags": [
+      "Culture"
+    ],
+    "industry": "Culture",
+    "price": "£50k – £100k",
+    "year": 2025,
+    "summary": "A Victorian building with four later extensions had grown a signage system nobody could follow. Visitors routinely missed two of the six galleries entirely.",
+    "blurb": "A Victorian building with four later extensions had grown a signage system nobody could follow. Visitors routinely missed two of the six galleries entirely.",
+    "solution": "We surveyed every decision point in the building and rebuilt the hierarchy around three questions a visitor actually asks: where am I, what is near me, how do I get out. A single typeface at four sizes replaced eleven competing styles. Floor-level colour banding carries through stairwells so the thread is never lost between levels.",
+    "results": "Gallery coverage rose from 61% to 94% of visitors seeing all six rooms. Front-of-house wayfinding questions dropped by roughly two thirds.",
+    "metrics": [
+      {
+        "value": 94,
+        "suffix": "%",
+        "label": "gallery coverage"
+      },
+      {
+        "value": 68,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "wayfinding questions"
+      }
+    ]
+  },
+  {
+    "id": "lumen-botanics-packaging",
+    "title": "Refill Packaging Programme",
+    "client": "Lumen Botanics",
+    "category": "Packaging",
+    "discipline": [
+      "Packaging"
+    ],
+    "tags": [
+      "Consumer"
+    ],
+    "industry": "Consumer",
+    "price": "£25k – £50k",
+    "year": 2025,
+    "summary": "A skincare range sold in glass was moving to refills, and the existing packaging gave shoppers no way to tell a starter bottle from a refill pouch on shelf.",
+    "blurb": "A skincare range sold in glass was moving to refills, and the existing packaging gave shoppers no way to tell a starter bottle from a refill pouch on shelf.",
+    "solution": "We built the distinction into structure rather than labelling. Starter bottles keep the weighted glass and a printed collar; refills ship in a flat pouch with the same collar printed flat, so the pair reads as a set from two metres away. A single ink change carries the whole range.",
+    "results": "Refill attachment reached 38% of repeat orders within two quarters, and packaging weight per unit fell by just over half.",
+    "metrics": [
+      {
+        "value": 38,
+        "suffix": "%",
+        "label": "refill attachment"
+      },
+      {
+        "value": 54,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "packaging weight"
+      }
+    ]
+  },
+  {
+    "id": "fieldnote-data-tool",
+    "title": "Survey Data Explorer",
+    "client": "Fieldnote",
+    "category": "Data Tools",
+    "discipline": [
+      "Data Tools"
+    ],
+    "tags": [
+      "Research"
+    ],
+    "industry": "Research",
+    "price": "£100k – £150k",
+    "year": 2024,
+    "summary": "Field researchers were collecting good data and then losing it in spreadsheets. Nobody outside the team could answer a question without asking the team.",
+    "blurb": "Field researchers were collecting good data and then losing it in spreadsheets. Nobody outside the team could answer a question without asking the team.",
+    "solution": "We built a browser tool that reads the existing exports untouched, so no change to collection practice was needed. Filters are expressed in the researchers' own vocabulary rather than column names, and every view has a permanent link, which turned out to matter more than any chart.",
+    "results": "Internal data requests to the research team fell by about 70%. The tool now serves four departments that previously had no access at all.",
+    "metrics": [
+      {
+        "value": 70,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "internal data requests"
+      },
+      {
+        "value": 4,
+        "suffix": "",
+        "label": "departments served"
+      }
+    ]
+  },
+  {
+    "id": "verso-mills-identity",
+    "title": "Mill Identity and Signage",
+    "client": "Verso Mills",
+    "category": "Editorial",
+    "discipline": [
+      "Editorial"
+    ],
+    "tags": [
+      "Manufacturing"
+    ],
+    "industry": "Manufacturing",
+    "price": "£25k – £50k",
+    "year": 2024,
+    "summary": "A 140-year-old textile mill reopening as a workspace needed an identity that neither erased its history nor turned it into pastiche.",
+    "blurb": "A 140-year-old textile mill reopening as a workspace needed an identity that neither erased its history nor turned it into pastiche.",
+    "solution": "We drew the letterforms from the mill's own cast-iron column capitals and nothing else. The palette is sampled from the building: brick, oxide, the particular green of the window frames. Applied sparingly, so the architecture stays the loudest thing in the room.",
+    "results": "The identity has carried through two years of phased reopening without amendment.",
+    "metrics": []
+  },
+  {
+    "id": "tollgate-sound-install",
+    "title": "Entrance Sound Installation",
+    "client": "Tollgate",
+    "category": "Sound & Audio",
+    "discipline": [
+      "Sound & Audio"
+    ],
+    "tags": [
+      "Culture"
+    ],
+    "industry": "Culture",
+    "price": "£15k – £25k",
+    "year": 2024,
+    "summary": "A civic building wanted its entrance to feel less like a corridor without adding anything visible to a protected interior.",
+    "blurb": "A civic building wanted its entrance to feel less like a corridor without adding anything visible to a protected interior.",
+    "solution": "A sixteen-channel installation tuned to the room's own reverberation. The piece responds to footfall density, so it thins out when the space is busy and fills in when it is empty — the opposite of what people expect, and the reason it never becomes wallpaper.",
+    "results": "Measured dwell time in the entrance hall roughly doubled. The piece has run continuously since install with no reported complaints.",
+    "metrics": [
+      {
+        "value": 112,
+        "suffix": "%",
+        "prefix": "+",
+        "label": "entrance dwell time"
+      }
+    ]
+  },
+  {
+    "id": "kestrel-row-typeface",
+    "title": "Custom Typeface Family",
+    "client": "Kestrel Row",
+    "category": "Typeface Design",
+    "discipline": [
+      "Typeface Design"
+    ],
+    "tags": [
+      "Publishing"
+    ],
+    "industry": "Publishing",
+    "price": "£50k – £100k",
+    "year": 2024,
+    "summary": "A literary imprint was licensing three unrelated typefaces and paying for all of them, with no family resemblance across the list.",
+    "blurb": "A literary imprint was licensing three unrelated typefaces and paying for all of them, with no family resemblance across the list.",
+    "solution": "A single family at three optical sizes — caption, text and display — drawn for long-form reading first and headlines second. The display weights carry a slight asymmetry in the bowls that only shows above 48pt, which gives covers a signature without costing anything in the body text.",
+    "results": "Licensing costs fell to zero after year one. The imprint now sets everything from one family.",
+    "metrics": [
+      {
+        "value": 100,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "licensing cost"
+      }
+    ]
+  },
+  {
+    "id": "brackish-spatial",
+    "title": "Pop-Up Retail Environment",
+    "client": "Brackish",
+    "category": "Spatial Design",
+    "discipline": [
+      "Spatial Design"
+    ],
+    "tags": [
+      "Retail"
+    ],
+    "industry": "Retail",
+    "price": "£50k – £100k",
+    "year": 2025,
+    "summary": "A direct-to-consumer brand with no physical presence wanted six weeks in a high-street unit, with everything reusable afterwards.",
+    "blurb": "A direct-to-consumer brand with no physical presence wanted six weeks in a high-street unit, with everything reusable afterwards.",
+    "solution": "Every fixture is a variation on one plywood module that flat-packs into two crates. The unit was configured four different ways over the six weeks without new material, which let the brand test three merchandising layouts against real footfall.",
+    "results": "The system has since run in five further locations. Fit-out cost per location after the first fell by around 80%.",
+    "metrics": [
+      {
+        "value": 5,
+        "suffix": "",
+        "label": "further locations"
+      },
+      {
+        "value": 80,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "fit-out cost"
+      }
+    ]
+  },
+  {
+    "id": "ashgrove-installation",
+    "title": "Reading Room Installation",
+    "client": "Ashgrove",
+    "category": "Installations",
+    "discipline": [
+      "Installations"
+    ],
+    "tags": [
+      "Education"
+    ],
+    "industry": "Education",
+    "price": "£25k – £50k",
+    "year": 2023,
+    "summary": "A university library had a study room nobody used, with good light and bad acoustics.",
+    "blurb": "A university library had a study room nobody used, with good light and bad acoustics.",
+    "solution": "Forty suspended felt baffles cut to the profile of the window mullions, so the room reads as one idea rather than an acoustic treatment bolted on. Reverberation time came down enough for the room to work for quiet group study, which is what students had actually been asking for.",
+    "results": "Room occupancy went from near zero to consistently full during term.",
+    "metrics": [
+      {
+        "value": 88,
+        "suffix": "%",
+        "label": "term-time occupancy"
+      }
+    ]
+  },
+  {
+    "id": "pennant-editorial",
+    "title": "Annual Report Redesign",
+    "client": "Pennant",
+    "category": "Editorial",
+    "discipline": [
+      "Editorial"
+    ],
+    "tags": [
+      "Finance"
+    ],
+    "industry": "Finance",
+    "price": "£15k – £25k",
+    "year": 2025,
+    "summary": "An annual report that nobody outside the finance team had ever read end to end.",
+    "blurb": "An annual report that nobody outside the finance team had ever read end to end.",
+    "solution": "We cut it from 96 pages to 48 by removing everything that duplicated the accounts, then gave the remaining narrative a proper editorial structure. Charts were rebuilt to one visual grammar instead of nine.",
+    "results": "Average time on the digital edition rose from under two minutes to just over nine.",
+    "metrics": [
+      {
+        "value": 9,
+        "suffix": "min",
+        "label": "average read time"
+      },
+      {
+        "value": 50,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "page count"
+      }
+    ]
+  },
+  {
+    "id": "millrace-wayfinding",
+    "title": "Hospital Department Signage",
+    "client": "Millrace",
+    "category": "Wayfinding",
+    "discipline": [
+      "Wayfinding"
+    ],
+    "tags": [
+      "Healthcare"
+    ],
+    "industry": "Healthcare",
+    "price": "£100k – £150k",
+    "year": 2024,
+    "summary": "A hospital site built in four phases across sixty years, where patients were routinely late to appointments because they could not find the department.",
+    "blurb": "A hospital site built in four phases across sixty years, where patients were routinely late to appointments because they could not find the department.",
+    "solution": "We abandoned the building names, which meant nothing to patients, and signed the route by appointment type instead — the words printed on the letter people arrive holding. Colour is secondary and never carries meaning on its own, so the system works for colour-blind visitors.",
+    "results": "Late arrivals attributed to navigation fell by just over 40% in the first year.",
+    "metrics": [
+      {
+        "value": 41,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "navigation-related lateness"
+      }
+    ]
+  },
+  {
+    "id": "gannet-data-tool",
+    "title": "Fleet Monitoring Dashboard",
+    "client": "Gannet",
+    "category": "Data Tools",
+    "discipline": [
+      "Data Tools"
+    ],
+    "tags": [
+      "Logistics"
+    ],
+    "industry": "Logistics",
+    "price": "£50k – £100k",
+    "year": 2024,
+    "summary": "Depot managers were reading six separate reports each morning and reconciling them by hand.",
+    "blurb": "Depot managers were reading six separate reports each morning and reconciling them by hand.",
+    "solution": "One screen, built from the same six feeds, with the reconciliation done server-side. The design decision that mattered was showing exceptions only — a depot running normally shows almost nothing, which is why people actually look at it.",
+    "results": "Morning reporting time per depot fell from roughly 40 minutes to under 5.",
+    "metrics": [
+      {
+        "value": 88,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "morning reporting time"
+      },
+      {
+        "value": 6,
+        "suffix": "",
+        "label": "feeds unified"
+      }
+    ]
+  },
+  {
+    "id": "saltmarsh-packaging",
+    "title": "Seasonal Gift Range",
+    "client": "Saltmarsh",
+    "category": "Packaging",
+    "discipline": [
+      "Packaging"
+    ],
+    "tags": [
+      "Food and Drink"
+    ],
+    "industry": "Food and Drink",
+    "price": "£15k – £25k",
+    "year": 2024,
+    "summary": "A small producer needed gift packaging that could be assembled by hand in a kitchen, not a factory.",
+    "blurb": "A small producer needed gift packaging that could be assembled by hand in a kitchen, not a factory.",
+    "solution": "One die-cut, no glue, folded in under a minute by someone who has not done it before. The print runs on uncoated stock the producer could source locally, which kept minimum orders low enough for a seasonal range to make sense.",
+    "results": "The range sold through fully in its first season and has run each year since.",
+    "metrics": []
+  },
+  {
+    "id": "oriel-sound",
+    "title": "Exhibition Audio Guide",
+    "client": "Oriel",
+    "category": "Sound & Audio",
+    "discipline": [
+      "Sound & Audio"
+    ],
+    "tags": [
+      "Culture"
+    ],
+    "industry": "Culture",
+    "price": "£25k – £50k",
+    "year": 2023,
+    "summary": "An exhibition with a strong narrative and an audio guide that worked against it, forcing a fixed route through a room designed to be wandered.",
+    "blurb": "An exhibition with a strong narrative and an audio guide that worked against it, forcing a fixed route through a room designed to be wandered.",
+    "solution": "We rewrote the guide as twelve short pieces that work in any order, each ninety seconds, each complete on its own. Visitors trigger them by proximity rather than keypad, so the guide follows the visitor rather than the other way round.",
+    "results": "Completion rate rose from 23% to 71%, and average visit length rose by eleven minutes.",
+    "metrics": [
+      {
+        "value": 71,
+        "suffix": "%",
+        "label": "guide completion"
+      },
+      {
+        "value": 11,
+        "suffix": "min",
+        "prefix": "+",
+        "label": "visit length"
+      }
+    ]
+  },
+  {
+    "id": "thurlow-spatial",
+    "title": "Studio Workspace Fit-Out",
+    "client": "Thurlow",
+    "category": "Spatial Design",
+    "discipline": [
+      "Spatial Design"
+    ],
+    "tags": [
+      "Professional Services"
+    ],
+    "industry": "Professional Services",
+    "price": "£150k – £250k",
+    "year": 2025,
+    "summary": "A practice doubling in headcount in a building it could not extend.",
+    "blurb": "A practice doubling in headcount in a building it could not extend.",
+    "solution": "We took back the circulation space, which was 30% of the floor and used for nothing, and redistributed it as six small rooms people actually book. Open desks lost a little space and gained much better acoustics as a result.",
+    "results": "Headcount rose 94% in the same footprint. Bookable room hours went from zero to roughly 140 a week.",
+    "metrics": [
+      {
+        "value": 94,
+        "suffix": "%",
+        "prefix": "+",
+        "label": "headcount, same footprint"
+      },
+      {
+        "value": 140,
+        "suffix": "",
+        "label": "bookable hours/week"
+      }
+    ]
+  },
+  {
+    "id": "coldharbour-identity",
+    "title": "Brewery Identity System",
+    "client": "Coldharbour",
+    "category": "Editorial",
+    "discipline": [
+      "Editorial"
+    ],
+    "tags": [
+      "Food and Drink"
+    ],
+    "industry": "Food and Drink",
+    "price": "£25k – £50k",
+    "year": 2023,
+    "summary": "A brewery with eleven beers, eleven label designs and no family resemblance between any of them.",
+    "blurb": "A brewery with eleven beers, eleven label designs and no family resemblance between any of them.",
+    "solution": "A fixed label architecture where only two elements change per beer: a single colour and a hand-drawn mark. Everything else is constant, which means a new beer takes an afternoon rather than a fortnight.",
+    "results": "The range now runs to nineteen beers on the same system.",
+    "metrics": [
+      {
+        "value": 19,
+        "suffix": "",
+        "label": "beers on one system"
+      }
+    ]
+  },
+  {
+    "id": "linnet-installations",
+    "title": "Seasonal Light Installation",
+    "client": "Linnet",
+    "category": "Installations",
+    "discipline": [
+      "Installations"
+    ],
+    "tags": [
+      "Civic"
+    ],
+    "industry": "Civic",
+    "price": "£50k – £100k",
+    "year": 2024,
+    "summary": "A market square wanted something for the winter months that was not a tree and not branded.",
+    "blurb": "A market square wanted something for the winter months that was not a tree and not branded.",
+    "solution": "Two hundred and forty suspended points on a catenary grid, programmed to a very slow cycle — a full pass takes eleven minutes, so nobody sees it repeat. Built from stock components so the square can rerun it without us.",
+    "results": "Evening footfall in the square rose by around a third over the six-week run.",
+    "metrics": [
+      {
+        "value": 33,
+        "suffix": "%",
+        "prefix": "+",
+        "label": "evening footfall"
+      },
+      {
+        "value": 6,
+        "suffix": "wk",
+        "label": "run length"
+      }
+    ]
+  },
+  {
+    "id": "ravensworth-typeface",
+    "title": "Signage Typeface",
+    "client": "Ravensworth",
+    "category": "Typeface Design",
+    "discipline": [
+      "Typeface Design"
+    ],
+    "tags": [
+      "Civic"
+    ],
+    "industry": "Civic",
+    "price": "£50k – £100k",
+    "year": 2023,
+    "summary": "A council estate regeneration needed signage legible at distance to an ageing population, in a typeface that was not a transport clone.",
+    "blurb": "A council estate regeneration needed signage legible at distance to an ageing population, in a typeface that was not a transport clone.",
+    "solution": "Drawn for the specific sign sizes in use rather than as a general family, with open apertures and a tall x-height. Tested on site at actual viewing distances before the drawing was finished, which changed the lowercase g twice.",
+    "results": "Legibility testing showed correct reading at 1.4× the distance of the previous signage.",
+    "metrics": [
+      {
+        "value": 40,
+        "suffix": "%",
+        "prefix": "+",
+        "label": "legible reading distance"
+      }
+    ]
+  },
+  {
+    "id": "pellow-data-tool",
+    "title": "Grant Allocation Tool",
+    "client": "Pellow",
+    "category": "Data Tools",
+    "discipline": [
+      "Data Tools"
+    ],
+    "tags": [
+      "Charity"
+    ],
+    "industry": "Charity",
+    "price": "£25k – £50k",
+    "year": 2025,
+    "summary": "A grant panel making forty decisions a year on paper, with no way to see how this year's allocations compared to last.",
+    "blurb": "A grant panel making forty decisions a year on paper, with no way to see how this year's allocations compared to last.",
+    "solution": "A simple tool that holds the applications and nothing else. The useful part is the comparison view, which shows the current round against the previous five by category and size — the question the panel always asked and never had an answer to.",
+    "results": "Panel meetings shortened by about a third, and the first year of allocations under the tool was the most evenly distributed on record.",
+    "metrics": [
+      {
+        "value": 33,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "panel meeting length"
+      },
+      {
+        "value": 5,
+        "suffix": "",
+        "label": "years comparable"
+      }
+    ]
+  },
+  {
+    "id": "burnsall-spatial",
+    "title": "Visitor Centre Interior",
+    "client": "Burnsall",
+    "category": "Spatial Design",
+    "discipline": [
+      "Spatial Design"
+    ],
+    "tags": [
+      "Tourism"
+    ],
+    "industry": "Tourism",
+    "price": "£150k – £250k",
+    "year": 2024,
+    "summary": "A rural visitor centre where most people walked in, looked around and left within ninety seconds.",
+    "blurb": "A rural visitor centre where most people walked in, looked around and left within ninety seconds.",
+    "solution": "We moved the one genuinely remarkable object from the back wall to the entrance, which sounds obvious and took three months to agree. Everything else is arranged as a loop off that single moment, so the building has a beginning.",
+    "results": "Average dwell time went from 1m 30s to just over 14 minutes. Shop conversion roughly tripled.",
+    "metrics": [
+      {
+        "value": 14,
+        "suffix": "min",
+        "label": "average dwell"
+      },
+      {
+        "value": 210,
+        "suffix": "%",
+        "prefix": "+",
+        "label": "shop conversion"
+      }
+    ]
+  },
+  {
+    "id": "mardale-packaging",
+    "title": "Flat-Pack Shipping System",
+    "client": "Mardale",
+    "category": "Packaging",
+    "discipline": [
+      "Packaging"
+    ],
+    "tags": [
+      "Retail"
+    ],
+    "industry": "Retail",
+    "price": "£50k – £100k",
+    "year": 2025,
+    "summary": "Breakage in transit was running high and the packaging solution was more cardboard, which made shipping cost worse.",
+    "blurb": "Breakage in transit was running high and the packaging solution was more cardboard, which made shipping cost worse.",
+    "solution": "We changed the fold rather than the material. A single scored insert suspends the product away from all six faces, using less board than the previous void fill.",
+    "results": "Breakage fell from 4.1% to 0.6% of shipments. Board use per shipment fell by around a fifth.",
+    "metrics": [
+      {
+        "value": 85,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "breakage rate"
+      },
+      {
+        "value": 21,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "board per shipment"
+      }
+    ]
+  },
+  {
+    "id": "crowle-editorial",
+    "title": "Membership Magazine",
+    "client": "Crowle",
+    "category": "Editorial",
+    "discipline": [
+      "Editorial"
+    ],
+    "tags": [
+      "Membership"
+    ],
+    "industry": "Membership",
+    "price": "£25k – £50k",
+    "year": 2023,
+    "summary": "A quarterly magazine members said they valued and the data showed they did not open.",
+    "blurb": "A quarterly magazine members said they valued and the data showed they did not open.",
+    "solution": "We asked what they did read, which turned out to be the listings at the back. The redesign puts those first and treats the features as the back half, which inverted the whole book and upset nobody.",
+    "results": "Open rate on the digital edition went from 19% to 54%.",
+    "metrics": [
+      {
+        "value": 54,
+        "suffix": "%",
+        "label": "digital open rate"
+      }
+    ]
+  },
+  {
+    "id": "haldon-sound",
+    "title": "Transport Hub Soundscape",
+    "client": "Haldon",
+    "category": "Sound & Audio",
+    "discipline": [
+      "Sound & Audio"
+    ],
+    "tags": [
+      "Transport"
+    ],
+    "industry": "Transport",
+    "price": "£100k – £150k",
+    "year": 2025,
+    "summary": "A new interchange that tested well on every measure except how it felt to wait in.",
+    "blurb": "A new interchange that tested well on every measure except how it felt to wait in.",
+    "solution": "A low soundscape keyed to the departure boards, so the room changes very slightly a minute before each departure. Most people never consciously notice it; they just look up at the right moment.",
+    "results": "Missed-departure incidents fell noticeably in the first quarter, and perceived wait time in surveys dropped by about 20% against unchanged actual waits.",
+    "metrics": [
+      {
+        "value": 20,
+        "suffix": "%",
+        "prefix": "-",
+        "label": "perceived wait time"
+      }
+    ]
+  },
+  {
+    "id": "stanegate-wayfinding",
+    "title": "Trail Marker System",
+    "client": "Stanegate",
+    "category": "Wayfinding",
+    "discipline": [
+      "Wayfinding"
+    ],
+    "tags": [
+      "Tourism"
+    ],
+    "industry": "Tourism",
+    "price": "£15k – £25k",
+    "year": 2024,
+    "summary": "A long-distance trail marked by four different organisations over thirty years, with walkers regularly leaving the route at handover points.",
+    "blurb": "A long-distance trail marked by four different organisations over thirty years, with walkers regularly leaving the route at handover points.",
+    "solution": "One marker type, one mounting, installed at a consistent rhythm rather than wherever a post already stood. The detail that fixed the handovers was marking confirmation 100m *after* each junction, not at it.",
+    "results": "Reported wrong turns at the four handover points fell to near zero in the first season.",
+    "metrics": [
+      {
+        "value": 4,
+        "suffix": "",
+        "label": "handovers resolved"
+      }
+    ]
+  },
+  {
+    "id": "welbury-installations",
+    "title": "Atrium Hanging Sculpture",
+    "client": "Welbury",
+    "category": "Installations",
+    "discipline": [
+      "Installations"
+    ],
+    "tags": [
+      "Corporate"
+    ],
+    "industry": "Corporate",
+    "price": "£100k – £150k",
+    "year": 2024,
+    "summary": "A six-storey atrium that photographed well and felt like nothing to stand in.",
+    "blurb": "A six-storey atrium that photographed well and felt like nothing to stand in.",
+    "solution": "A suspended piece sized to be read from the third floor rather than the ground, which is where people actually spend time. From below it reads as weather; from the walkways it resolves into a single form.",
+    "results": "The atrium is now the building's most-booked informal meeting space.",
+    "metrics": []
+  }
+]
