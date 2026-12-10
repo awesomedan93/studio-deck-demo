@@ -1,0 +1,17 @@
+# DigitalOcean App Platform spec. Import this when creating the app, or run
+# doctl apps create --spec .do/app.yaml once doctl is authenticated.
+#
+# base is already './' in vite.config, so the same build serves correctly at
+# a domain root here and under a project path on GitHub Pages.
+name: studio-deck-demo
+region: lon
+static_sites:
+  - name: deck
+    github:
+      repo: awesomedan93/studio-deck-demo
+      branch: main
+      deploy_on_push: true
+    build_command: npm run build
+    output_dir: dist
+    environment_slug: node-js
+    catchall_document: index.html
